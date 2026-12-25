@@ -1,0 +1,14 @@
+{
+  "appId": "com.openjarvis.mobile",
+  "appName": "OpenJarvis",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "hostname": "localhost",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#070b11"
+  }
+}
